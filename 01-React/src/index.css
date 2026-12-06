@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    width: 100vw;
+    background-color: black;
+    padding: 30px;
+    display: flex;
+    gap: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    flex-wrap: wrap;
+
+}
+
+.card {
+    height: 350px;
+    width: 280px;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.card .top {
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 10px;
+    flex-direction: row
+}
+
+.top .img {
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-color: rgb(0, 0, 0);
+    padding: 2px;
+}
+
+.top button {
+    padding: 5px 10px;
+    border: 1px solid transparent;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.bottom {
+    width: 100%;
+    margin: 0;
+
+    border-top: 1px solid rgb(201, 201, 201);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+
+}
+
+.bottom {
+    margin-left: auto;
+    /* pushes the button to the right edge */
+}
+
+.left-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+}
+
+.bottom p {
+    font-size: 12px;
+    font-weight: 200;
+}
+
+.bottom button {
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    font-size: 14px;
+}
+
+.centre {
+    padding: 10px;
+}
+
+.centre h3 {
+    font-size: 18px;
+    font-weight: 900;
+    margin-bottom: 15px;
+
+}
+
+.centre h3 span {
+    font-size: 10px;
+    font-weight: 00;
+    color: rgb(109, 109, 108);
+    margin-left: 10px;
+
+}
+
+.centre h2 {
+    font-size: 22px;
+}
+
+.centre .tag {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.centre .tag h4 {
+    width: fit-content;
+    font-size: 14px;
+    background-color: rgb(201, 201, 201);
+    color: black;
+    padding: 5px 10px;
+    font-weight: 500;
+    margin-top: 10px;
+}
