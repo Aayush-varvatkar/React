@@ -1,0 +1,14 @@
+
+
+button{
+  background-color: gray;
+  color:aliceblue;
+  margin: 30px;
+  padding: 10px;
+}
+
+input{
+  height: 30px;
+  width: 180px ;
+  background-color: bisque;
+}
