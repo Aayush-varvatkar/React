@@ -1,0 +1,15 @@
+*{
+  margin: 30px;
+  padding: 0;
+}
+
+h3{
+  background-color: rgb(154, 154, 154);
+  height: auto;
+  width: fit-content;
+  padding: 10rem;
+  font-size: 5.5rem;
+}
+button{
+  padding: 30px;
+}
