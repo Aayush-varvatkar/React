@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: white;
+    font-size: xx-large;
+}
+
+button{
+    background-color: rgb(49, 49, 49);
+    margin: 50px;
+    border: white;
+    outline: none;
+    padding: 20px;
+    border-radius: 10%;
+}
+
+button:hover{
+    scale: 1.2;
+}
