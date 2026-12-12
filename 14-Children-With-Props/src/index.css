@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body{
+  height: 100vh;;
+  width: 100vw;
+  background-color: black;
+  color: white  ;
+}
+
+button{
+  font-size: x-large;
+  padding: 30px;
+  margin: 50px;
+  border-radius: 30px;
+}
