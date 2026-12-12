@@ -1,0 +1,38 @@
+*{
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+body{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: white;
+}
+
+h1{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 5em;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: rgb(11, 111, 78);
+}
+
+nav div{
+  display: flex;
+  gap: 30px;
+  font-size: x-large;
+  padding-right: 30px;
+  color: white;
+}
